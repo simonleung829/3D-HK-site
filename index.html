@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tsim Sha Tsui</title>
+<meta name="description" content="Walk, fly or ride a bike through Tsim Sha Tsui, Hong Kong, in 3D." />
+  <script type="module" crossorigin src="./assets/index-D2gCJe5y.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBkqhoqJ.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<header><h1>Tsim Sha Tsui</h1><p id="clock"></p></header>
+<p id="loading">Building the city</p>
+<nav id="views" aria-label="Viewpoints"></nav>
+<section id="panel">
+  <div class="row"><button id="ride" type="button">Ride a bike</button><button id="walk" type="button">Fly</button><button id="play" type="button">Play the day</button>
+  <label class="grow">Time <input id="time" type="range" min="5" max="21" step="0.05" value="15.25" /></label></div>
+  <div class="row">
+    <label>Date <input id="date" type="date" /></label>
+    <label>Haze <input id="haze" type="range" min="0" max="1" step="0.01" value="0.2" /></label>
+    <label>Cloud <input id="cloud" type="range" min="0" max="1" step="0.01" value="0.45" /></label>
+  </div>
+<p id="hint">Drag to look. W A S D or arrow keys to move, Shift to go faster. Scroll to step forward.</p>
+</section>
+<section id="ridehud" aria-label="Ride"><canvas id="map" width="320" height="320"></canvas><p id="street"></p><p><b id="speed">0</b> km/h</p></section>
+<p id="stats"></p>
+<p id="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> and <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a>). Surfaces: <a href="https://ambientcg.com" target="_blank" rel="noopener">ambientCG</a> (CC0). Terrain: Mapzen, SRTM. Shop names are invented.</p>
+</body>
+</html>
